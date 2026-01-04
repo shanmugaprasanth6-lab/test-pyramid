@@ -1,0 +1,44 @@
+
+    testpyramid
+
+test pyramid is a software testing strategy that visualizes the optimal number of tests for each layer: 
+->unit, integration, and end-to-end (or UI)
+importance of test pyramid:
+->Faster feedback:
+      Unit tests run very quickly, allowing developers to get immediate feedback and detect issues early.
+->Cost-effective testing:
+      Lower-level tests unit and integration are cheaper to write, maintain, and execute than UI tests.
+->Higher reliability:
+      UI tests are fragile and break easily. The pyramid reduces dependency on slow, flaky tests.
+-> More reliable:
+      To creates a strong foundation of reliable unit tests, leading to more stable integration and end-to-end tests.
+
+ Agile testing:
+   Quadrant 3  focuses on business-facing tests,like
+  -> Exploratory Testing  
+  -> Usability Testing  
+  -> Manual Functional Testing  
+  -> User Scenarios
+
+Reason:
+->Q3 is best for manual testing because it emphasizes user-focused validation and supports quality.
+->tests focus on user experience, behavior, and functionality from a business or customer perspective.
+->It can be allows testers to imagine creatively, adapt to changes, and provide valuable feedback early to the customers.
+
+  Unit Tests (Base)
+
+->Designed to verify individual components or functions in isolation.
+->They are fast to write, execute, and maintain, making them ideal for early bug detection.
+->Tools like using JUnit, NUnit, TestNG.
+
+ unit test detect bugs early like 
+*Fast execution
+*low cost of fixing bugs
+*run to earliest stage 
+
+unit test are easy to write 
+*Simple to automate
+*Require small data sets
+*Provide consistent and stable output
+
+  
